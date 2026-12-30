@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Chetna Bharti</h1>
-<h3 align="center">AI & ML Enthusiast | BTech 6th Sem | Problem Solver</h3>
+<h3 align="center">AI & ML Enthusiast | BTech 8th Sem | Problem Solver</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Chetna3110&label=Profile%20views&color=0e75b6&style=flat" />
